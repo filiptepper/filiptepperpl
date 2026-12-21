@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
 import TravelCard from "../components/TravelCard.astro";
 ---
 
@@ -108,6 +109,24 @@ import TravelCard from "../components/TravelCard.astro";
                 >
             </button>
         </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="space-y-4 pt-4">
+        <h2
+            class="text-[11px] font-mono text-slate-400 uppercase tracking-wider"
+        >
+            Projects
+        </h2>
+
+        <ProjectCard
+            title="Pluck"
+            description="Free, open-source macOS standalone host for Line 6 Helix Native & Helix Stadium Native — just plug in and play, no DAW needed."
+            href="https://github.com/filiptepper/Pluck"
+            iconSrc="/images/pluck-icon.jpg"
+            iconAlt="Pluck app icon"
+            tag="macOS · Open Source"
+        />
     </section>
 
     <!-- Travel Section -->

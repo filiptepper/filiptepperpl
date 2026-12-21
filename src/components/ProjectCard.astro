@@ -1,0 +1,40 @@
+---
+interface Props {
+    title: string;
+    description: string;
+    href: string;
+    iconSrc: string;
+    iconAlt: string;
+    tag: string;
+}
+
+const { title, description, href, iconSrc, iconAlt, tag } = Astro.props;
+---
+
+<a
+    href={href}
+    target="_blank"
+    rel="noopener"
+    class="group flex items-start gap-4 p-4 bg-white rounded-2xl border border-slate-200/70 hover:border-slate-300 hover:shadow-xs transition-all"
+>
+    <img
+        src={iconSrc}
+        alt={iconAlt}
+        class="w-12 h-12 rounded-xl object-cover shrink-0 shadow-xs"
+    />
+    <div class="min-w-0 flex-1 space-y-1">
+        <div class="flex items-baseline justify-between gap-2">
+            <h3
+                class="font-bold text-slate-900 text-sm group-hover:text-sky-600 transition-colors"
+            >
+                {title}
+            </h3>
+            <span class="text-[11px] font-mono text-slate-400 shrink-0"
+                >{tag}</span
+            >
+        </div>
+        <p class="text-xs text-slate-500 leading-relaxed">
+            {description}
+        </p>
+    </div>
+</a>
